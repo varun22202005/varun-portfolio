@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Varun Adhikari | Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header>
+    <h2 class="logo">Varun</h2>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#videos">Videos</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+
+<!-- HERO -->
+<section id="home" class="hero">
+
+    <img src="assets/images/profile.jpg" class="profile">
+
+    <h1>Varun Adhikari</h1>
+
+    <h3>B.Tech CSE | Graphic Era Hill University</h3>
+
+    <p>Video Editing • Videography • Creative Storytelling</p>
+
+    <button onclick="scrollToProjects()">View My Work</button>
+
+</section>
+
+
+<!-- PROJECTS -->
+<section id="projects">
+
+    <h2>My Projects</h2>
+
+    <div class="project-grid">
+
+        <div class="project-card">
+            <img src="assets/images/caesar_cipher.jpg" alt="Caesar Cipher">
+            <h3>Caesar Cipher</h3>
+            <p>Encryption & Decryption System</p>
+        </div>
+
+        <div class="project-card">
+            <img src="assets/images/erp_lite.jpg" alt="ERP Lite">
+            <h3>ERP Lite</h3>
+            <p>Mini College Management System</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- VIDEOS -->
+<section id="videos">
+
+    <h2>My Edited Videos</h2>
+
+    <div class="video-grid">
+
+        <div class="video-wrapper">
+            <div class="rotate-container">
+                <video controls poster="assets/images/ncc_thumb1.jpg">
+                    <source src="assets/videos/ncc_camp_highlights_2025.mp4" type="video/mp4">
+                </video>
+            </div>
+        </div>
+
+        <div class="video-wrapper">
+            <div class="rotate-container">
+                <video controls poster="assets/images/ncc_thumb2.jpg">
+                    <source src="assets/videos/ncc_parade_drill_2025.mp4" type="video/mp4">
+                </video>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+<section id="contact">
+
+    <h2>Contact Me</h2>
+
+    <div class="contact-icons">
+
+        <!-- Email -->
+        <a href="mailto:varunadhikari20@gmail.com" target="_blank">
+            <i class="fa-solid fa-envelope"></i>
+            <span>Email</span>
+            <small>varunadhikari20@gmail.com</small>
+        </a>
+
+        <!-- Instagram -->
+        <a href="https://instagram.com/varun_2_adhikari" target="_blank">
+            <i class="fa-brands fa-instagram"></i>
+            <span>Instagram</span>
+            <small>@varun_2_adhikari</small>
+        </a>
+
+        <!-- Phone -->
+        <a href="tel:6395688209">
+            <i class="fa-solid fa-phone"></i>
+            <span>Phone</span>
+            <small>6395688209</small>
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+    <p>© Varun Adhikari | Portfolio</p>
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
